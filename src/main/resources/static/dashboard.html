@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="SecureAuth user dashboard">
+
+    <meta name="theme-color"
+          content="#0f172a">
+
+    <title>Dashboard | SecureAuth</title>
+
+    <link rel="icon"
+          type="image/jpeg"
+          href="/images/favicon.jpeg">
+
+    <link rel="stylesheet"
+          href="/css/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- ================================================= -->
+    <!-- SIDEBAR -->
+    <!-- ================================================= -->
+
+    <aside class="sidebar">
+
+        <!-- BRAND -->
+        <div class="sidebar-brand">
+
+            <img
+                src="/images/logo.jpeg"
+                alt="SecureAuth Logo"
+                class="sidebar-logo"
+            >
+
+            <div class="brand-text">
+                <h2>SecureAuth</h2>
+                <span>Secure Platform</span>
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+        <nav class="sidebar-navigation">
+
+            <div class="nav-section-title">
+                MAIN MENU
+            </div>
+
+            <a href="/dashboard.html"
+               class="nav-item active">
+
+                <span class="nav-icon">▦</span>
+
+                <span>Dashboard</span>
+
+            </a>
+
+
+            <a href="/profile.html"
+               class="nav-item">
+
+                <span class="nav-icon">♙</span>
+
+                <span>My Profile</span>
+
+            </a>
+
+
+            <a href="/index.html"
+               class="nav-item">
+
+                <span class="nav-icon">⌂</span>
+
+                <span>Home</span>
+
+            </a>
+
+
+            <div class="nav-section-title security-title">
+                SECURITY
+            </div>
+
+            <div class="security-status">
+
+                <span class="security-icon">🔐</span>
+
+                <div>
+                    <strong>Protected</strong>
+                    <span>Your account is secure</span>
+                </div>
+
+            </div>
+
+        </nav>
+
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+
+            <button
+                type="button"
+                id="logoutButton"
+                class="logout-button">
+
+                <span>↪</span>
+
+                <span>Sign Out</span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================================================= -->
+    <!-- MAIN CONTENT -->
+    <!-- ================================================= -->
+
+    <main class="main-content">
+
+
+        <!-- TOP HEADER -->
+        <header class="top-header">
+
+            <div class="page-heading">
+
+                <span class="page-eyebrow">
+                    SECUREAUTH
+                </span>
+
+                <h1>Dashboard</h1>
+
+            </div>
+
+
+            <div class="session-status">
+
+                <span class="status-dot"></span>
+
+                <span>Secure Session</span>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTENT -->
+        <div class="dashboard-content">
+
+
+            <!-- ================================================= -->
+            <!-- WELCOME CARD -->
+            <!-- ================================================= -->
+
+            <section class="welcome-card">
+
+                <div class="welcome-content">
+
+                    <span class="welcome-eyebrow">
+                        ACCOUNT OVERVIEW
+                    </span>
+
+                    <h2>
+                        Welcome back,
+                        <span id="welcomeName">
+                            User
+                        </span>!
+                    </h2>
+
+                    <p>
+                        Your SecureAuth account is active and protected.
+                        Here's an overview of your account.
+                    </p>
+
+
+                    <div class="account-security">
+
+                        <span class="check-icon">
+                            ✓
+                        </span>
+
+                        <div>
+                            <strong>Account Secure</strong>
+                            <span>
+                                Authentication active
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROFILE -->
+                <div class="welcome-profile">
+
+                    <div class="profile-image-wrapper">
+
+                        <img
+                            src="/images/profile.jpeg"
+                            alt="Profile"
+                            id="profileImage"
+                        >
+
+                        <span class="online-indicator"></span>
+
+                    </div>
+
+                    <h3 id="profileName">
+                        User
+                    </h3>
+
+                    <p id="profileEmail">
+                        user@example.com
+                    </p>
+
+                    <span class="role-badge"
+                          id="profileRole">
+                        USER
+                    </span>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================================================= -->
+            <!-- STAT CARDS -->
+            <!-- ================================================= -->
+
+            <section class="stats-grid">
+
+
+                <!-- ACCOUNT -->
+                <div class="stat-card">
+
+                    <div class="stat-icon account-icon">
+                        ♙
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            ACCOUNT STATUS
+                        </span>
+
+                        <strong>
+                            Active
+                        </strong>
+
+                        <p>
+                            Your account is active
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AUTHENTICATION -->
+                <div class="stat-card">
+
+                    <div class="stat-icon auth-icon">
+                        🔐
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            AUTHENTICATION
+                        </span>
+
+                        <strong>
+                            Protected
+                        </strong>
+
+                        <p>
+                            JWT authentication enabled
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECURITY -->
+                <div class="stat-card">
+
+                    <div class="stat-icon security-card-icon">
+                        🛡️
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            SECURITY
+                        </span>
+
+                        <strong>
+                            Secure
+                        </strong>
+
+                        <p>
+                            Your session is protected
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ROLE -->
+                <div class="stat-card">
+
+                    <div class="stat-icon role-icon">
+                        ★
+                    </div>
+
+                    <div class="stat-content">
+
+                        <span class="stat-label">
+                            ACCOUNT ROLE
+                        </span>
+
+                        <strong id="roleText">
+                            USER
+                        </strong>
+
+                        <p>
+                            Current access level
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================================================= -->
+            <!-- ACCOUNT INFORMATION -->
+            <!-- ================================================= -->
+
+            <section class="information-card">
+
+                <div class="section-header">
+
+                    <div>
+                        <span class="section-eyebrow">
+                            ACCOUNT INFORMATION
+                        </span>
+
+                        <h2>Your account details</h2>
+                    </div>
+
+                    <a
+                        href="/profile.html"
+                        class="edit-profile-button">
+
+                        Edit Profile
+
+                    </a>
+
+                </div>
+
+
+                <div class="information-grid">
+
+
+                    <div class="information-item">
+
+                        <span class="information-label">
+                            Full Name
+                        </span>
+
+                        <strong id="accountName">
+                            User
+                        </strong>
+
+                    </div>
+
+
+                    <div class="information-item">
+
+                        <span class="information-label">
+                            Email Address
+                        </span>
+
+                        <strong id="accountEmail">
+                            user@example.com
+                        </strong>
+
+                    </div>
+
+
+                    <div class="information-item">
+
+                        <span class="information-label">
+                            Account Role
+                        </span>
+
+                        <strong id="accountRole">
+                            USER
+                        </strong>
+
+                    </div>
+
+
+                    <div class="information-item">
+
+                        <span class="information-label">
+                            Authentication
+                        </span>
+
+                        <strong class="secure-text">
+                            ✓ JWT Protected
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================================================= -->
+            <!-- SECURITY NOTICE -->
+            <!-- ================================================= -->
+
+            <section class="security-notice">
+
+                <div class="notice-icon">
+                    🛡️
+                </div>
+
+                <div class="notice-content">
+
+                    <h3>
+                        Your account is protected
+                    </h3>
+
+                    <p>
+                        SecureAuth uses token-based authentication
+                        to protect your account and secure your
+                        authenticated sessions.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 SecureAuth
+            </span>
+
+            <span>
+                •
+            </span>
+
+            <span>
+                Secure Authentication Platform
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="/js/dashboard.js"></script>
+
+</body>
+</html>

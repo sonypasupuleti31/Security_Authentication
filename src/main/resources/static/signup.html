@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Create your SecureAuth account securely">
+
+    <meta name="theme-color"
+          content="#0f172a">
+
+    <title>Create Account | SecureAuth</title>
+
+    <link rel="icon"
+          type="image/jpeg"
+          href="/images/favicon.jpeg">
+
+    <!-- Signup CSS -->
+    <link rel="stylesheet"
+          href="/css/signup.css">
+</head>
+
+<body>
+
+<div class="signup-page">
+
+    <!-- =====================================================
+         LEFT SIDE - VISUAL PANEL
+         ===================================================== -->
+
+    <section class="signup-visual">
+
+        <!-- Background overlay -->
+        <div class="visual-overlay"></div>
+
+        <div class="visual-content">
+
+            <!-- ================= BRAND ================= -->
+
+            <a href="/index.html"
+               class="visual-brand">
+
+                <img src="/images/logo.jpeg"
+                     alt="SecureAuth Logo">
+
+            </a>
+
+
+            <!-- ================= TEXT ================= -->
+
+            <div class="visual-text">
+
+                <span class="visual-label">
+                    🔐 SECURE AUTHENTICATION
+                </span>
+
+                <h1>
+                    Your identity.
+                    <br>
+                    <span>Your security.</span>
+                </h1>
+
+                <p>
+                    Create your SecureAuth account and take control
+                    of your digital identity with a secure,
+                    reliable and modern authentication experience.
+                </p>
+
+            </div>
+
+
+            <!-- ================= SECURITY FEATURES ================= -->
+
+            <div class="security-info">
+
+                <div class="security-info-item">
+
+                    <span class="info-icon">
+                        🔐
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Secure Authentication
+                        </strong>
+
+                        <small>
+                            Protected account access
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="security-info-item">
+
+                    <span class="info-icon">
+                        🛡️
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Protected User Data
+                        </strong>
+
+                        <small>
+                            Your information stays secure
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="security-info-item">
+
+                    <span class="info-icon">
+                        ⚡
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Modern Security
+                        </strong>
+
+                        <small>
+                            JWT-based authorization
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         RIGHT SIDE - SIGNUP FORM
+         ===================================================== -->
+
+    <section class="signup-panel">
+
+        <div class="signup-container">
+
+
+            <!-- ================= MOBILE LOGO ================= -->
+
+            <a href="/index.html"
+               class="mobile-brand">
+
+                <img src="/images/logo.jpeg"
+                     alt="SecureAuth Logo">
+
+            </a>
+
+
+            <!-- ================= HEADER ================= -->
+
+            <div class="signup-header">
+
+                <span class="welcome-label">
+                    CREATE YOUR ACCOUNT
+                </span>
+
+                <h2>
+                    Join SecureAuth
+                </h2>
+
+                <p>
+                    Create your account and experience
+                    secure authentication.
+                </p>
+
+            </div>
+
+
+            <!-- ================= MESSAGE ================= -->
+
+            <div id="signupMessage"
+                 class="form-message"
+                 role="alert"
+                 aria-live="polite"
+                 hidden>
+            </div>
+
+
+            <!-- ================= SIGNUP FORM ================= -->
+
+            <form id="signupForm"
+                  class="signup-form"
+                  method="post"
+                  autocomplete="on"
+                  novalidate>
+
+
+                <!-- ================= FULL NAME ================= -->
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Full Name
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            👤
+                        </span>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                            maxlength="100"
+                            aria-required="true">
+
+                    </div>
+
+                    <small id="fullNameError"
+                           class="field-error">
+                    </small>
+
+                </div>
+
+
+                <!-- ================= EMAIL ================= -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            ✉
+                        </span>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                            maxlength="100"
+                            aria-required="true">
+
+                    </div>
+
+                    <small id="emailError"
+                           class="field-error">
+                    </small>
+
+                </div>
+
+
+                <!-- ================= PASSWORD ================= -->
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            🔒
+                        </span>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a strong password"
+                            autocomplete="new-password"
+                            required
+                            minlength="8"
+                            maxlength="100"
+                            aria-required="true">
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="togglePassword"
+                            aria-label="Show password"
+                            aria-pressed="false">
+
+                            👁
+
+                        </button>
+
+                    </div>
+
+                    <small id="passwordError"
+                           class="field-error">
+                    </small>
+
+
+                    <!-- Password Strength -->
+
+                    <div class="password-strength">
+
+                        <div class="password-strength-bar">
+
+                            <span id="strengthBar">
+                            </span>
+
+                        </div>
+
+                        <span class="password-strength-text"
+                              id="strengthText">
+
+                            Use at least 8 characters
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= CONFIRM PASSWORD ================= -->
+
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            🔐
+                        </span>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Re-enter your password"
+                            autocomplete="new-password"
+                            required
+                            minlength="8"
+                            maxlength="100"
+                            aria-required="true">
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="toggleConfirmPassword"
+                            aria-label="Show confirm password"
+                            aria-pressed="false">
+
+                            👁
+
+                        </button>
+
+                    </div>
+
+                    <small id="confirmPasswordError"
+                           class="field-error">
+                    </small>
+
+                </div>
+
+
+                <!-- ================= TERMS ================= -->
+
+                <div class="form-options">
+
+                    <label class="remember-me">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            required>
+
+                        <span>
+                            I agree to the
+                            <a href="#"
+                               class="terms-link">
+                                Terms of Service
+                            </a>
+                            and
+                            <a href="#"
+                               class="terms-link">
+                                Privacy Policy
+                            </a>.
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- ================= CREATE ACCOUNT ================= -->
+
+                <button
+                    type="submit"
+                    class="signup-button"
+                    id="signupButton">
+
+                    <span class="button-text">
+                        Create Account
+                    </span>
+
+                    <span class="button-loader"
+                          aria-hidden="true">
+                    </span>
+
+                    <span class="button-arrow">
+                        →
+                    </span>
+
+                </button>
+
+
+            </form>
+
+
+            <!-- ================= DIVIDER ================= -->
+
+            <div class="signup-divider">
+
+                <span>
+                    Already have an account?
+                </span>
+
+            </div>
+
+
+            <!-- ================= LOGIN ================= -->
+
+            <a href="/login.html"
+               class="login-account-button">
+
+                Sign in to your account
+
+            </a>
+
+
+            <!-- ================= BACK HOME ================= -->
+
+            <a href="/index.html"
+               class="back-home">
+
+                <span>
+                    ←
+                </span>
+
+                Back to SecureAuth
+
+            </a>
+
+
+            <!-- ================= SECURITY NOTICE ================= -->
+
+            <div class="signup-security-note">
+
+                <span class="note-icon">
+                    🛡️
+                </span>
+
+                <p>
+                    Your account information is protected.
+                    Never share your password or authentication
+                    credentials with anyone.
+                </p>
+
+            </div>
+
+
+            <!-- ================= FOOTER ================= -->
+
+            <div class="signup-footer">
+
+                <span>
+                    © 2026 SecureAuth
+                </span>
+
+                <span class="footer-separator">
+                    •
+                </span>
+
+                <span>
+                    Secure Authentication Platform
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+<!-- Signup JavaScript -->
+<script src="/js/signup.js"></script>
+
+</body>
+</html>
